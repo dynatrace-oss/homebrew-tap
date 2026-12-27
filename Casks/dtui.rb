@@ -6,25 +6,25 @@ cask "dtui" do
     end
   end
 
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     on_arm do
-      sha256 "338c094061313527482d79350327dde9821cb6db23bdb38913c0ffa3ca6b1307"
+      sha256 "32b1b5c98d89d8db4318301119a9c659bd313dd544c45c648ce15042fcc2154f"
       url "https://github.com/dynatrace-oss/dtui/releases/download/v#{version}/dtui_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "b090fdb552f3ac6baea39e6afc643deeca3db9211f31f5ffd19703b0f3a7ed01"
+      sha256 "26ba09f8b8285473c1e928028c9238efebed4c9901ed3eb4e5acfb3c2cd234bb"
       url "https://github.com/dynatrace-oss/dtui/releases/download/v#{version}/dtui_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "cada62121bb7e990c8117e4501af8371300ed0cbde56fe7991c8688db4cd2fcc"
+      sha256 "f5cdaf4ac167735e2b772a54e381cbaf05c050f5aec6f9e331c6eb5d79dffb5a"
       url "https://github.com/dynatrace-oss/dtui/releases/download/v#{version}/dtui_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "89fbaf8e22643e16d7be1ea748c1ce0122b925baddcf5a4e10767086e8fcf5ac"
+      sha256 "a3a036174426dc28b2abc39ff718261ceae0471b4bb8ef3511b1566cb915952f"
       url "https://github.com/dynatrace-oss/dtui/releases/download/v#{version}/dtui_#{version}_linux_amd64.tar.gz"
     end
   end
